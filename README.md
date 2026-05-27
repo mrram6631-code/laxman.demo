@@ -1,3 +1,4 @@
 # laxman.demo
-this is second Git repository
-author-laxman prasad
+this is second Git repository.
+<br>
+Author-laxman prasad
